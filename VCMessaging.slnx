@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="VCMessaging.Api/VCMessaging.Api.csproj" />
+  <Project Path="VCMessaging.Application/VCMessaging.Application.csproj" />
+  <Project Path="VCMessaging.Domain/VCMessaging.Domain.csproj" />
+  <Project Path="VCMessaging.Infrastructure/VCMessaging.Infrastructure.csproj" />
+  <Project Path="VCMessaging.Tests/VCMessaging.Tests.csproj" />
+</Solution>
