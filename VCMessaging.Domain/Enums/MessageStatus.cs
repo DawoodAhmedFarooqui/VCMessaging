@@ -1,8 +1,8 @@
 namespace VCMessaging.Domain.Enums;
 
-public enum Status
+public enum MessageStatus
 {
     Pending = 1,
-    Sent = 2,  
+    Sent = 2,
     Failed = 3,
 }

@@ -15,7 +15,7 @@ public class Message
 
     public required string PhoneNumber { get; set; }
     public required string Body { get; set; }
-    public Status Status { get; set; } = Status.Pending;
+    public MessageStatus Status { get; set; } = MessageStatus.Pending;
     public string? ProviderMessageId { get; set; }
     public string? ProviderResponse { get; set; }
     public string? ErrorMessage { get; set; }
