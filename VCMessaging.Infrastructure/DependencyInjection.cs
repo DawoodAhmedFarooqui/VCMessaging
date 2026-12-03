@@ -1,6 +1,8 @@
 using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.DependencyInjection;
 using VCMessaging.Infrastructure.Persistence;
+using VCMessaging.Application.Contracts;
+using VCMessaging.Infrastructure.Repositories;
 
 namespace VCMessaging.Infrastructure;
 
@@ -12,6 +14,8 @@ public static class DependencyInjection
     {
         services.AddDbContext<VCMessagingDbContext>(options =>
             options.UseNpgsql(connectionString));
+
+        services.AddScoped<ICustomerRepository, CustomerRepository>();
 
         return services;
     }
