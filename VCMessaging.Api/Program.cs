@@ -2,12 +2,16 @@ using VCMessaging.Api.Middleware;
 using VCMessaging.Application.Services;
 using VCMessaging.Infrastructure;
 using VCMessaging.Infrastructure.Persistence;
+using System.Text.Json.Serialization;
 
 var builder = WebApplication.CreateBuilder(args);
 
 // Add services to the container.
 
-builder.Services.AddControllers();
+// converting enums as text e.g. Reminder instead of 1 value
+builder.Services.AddControllers().AddJsonOptions(options =>
+                                options.JsonSerializerOptions.Converters.Add(new JsonStringEnumConverter()));
+
 // Learn more about configuring OpenAPI at https://aka.ms/aspnet/openapi
 builder.Services.AddOpenApi();
 builder.Services.AddProblemDetails();
@@ -18,6 +22,7 @@ var connectionString = builder.Configuration.GetConnectionString("DefaultConnect
 
 builder.Services.AddInfrastructure(connectionString);
 builder.Services.AddScoped<CustomerService>();
+builder.Services.AddScoped<TemplateService>();
 
 var app = builder.Build();
 

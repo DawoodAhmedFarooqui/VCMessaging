@@ -16,6 +16,7 @@ public static class DependencyInjection
             options.UseNpgsql(connectionString));
 
         services.AddScoped<ICustomerRepository, CustomerRepository>();
+        services.AddScoped<ITemplateRepository, TemplateRepository>();
 
         return services;
     }
