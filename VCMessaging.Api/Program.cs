@@ -23,6 +23,8 @@ var connectionString = builder.Configuration.GetConnectionString("DefaultConnect
 builder.Services.AddInfrastructure(connectionString, builder.Configuration);
 builder.Services.AddScoped<CustomerService>();
 builder.Services.AddScoped<TemplateService>();
+builder.Services.AddScoped<MessageService>();
+builder.Services.AddSingleton(TimeProvider.System);
 
 var app = builder.Build();
 

@@ -20,6 +20,7 @@ public static class DependencyInjection
 
         services.AddScoped<ICustomerRepository, CustomerRepository>();
         services.AddScoped<ITemplateRepository, TemplateRepository>();
+        services.AddScoped<IMessageRepository, MessageRepository>();
 
         var accessKey = configuration["MessageBird:AccessKey"];
 

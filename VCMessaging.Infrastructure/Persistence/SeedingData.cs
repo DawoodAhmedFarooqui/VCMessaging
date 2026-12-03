@@ -37,9 +37,9 @@ public static class SeedingData
             }
         );
         db.Customers.AddRange(
-            new Customer { CreditNumber = "CUS-10001", Name = "Dawood Ahmed", PhoneNumber = "+4915259532519", Amount = 10.00m, DueDate = new DateOnly(2026, 12, 10) },
-            new Customer { CreditNumber = "CUS-10002", Name = "John Smith", PhoneNumber = "+4915259532519", Amount = 200.10m, DueDate = new DateOnly(2026, 12, 1) },
-            new Customer { CreditNumber = "CUS-10003", Name = "Paul Walker", PhoneNumber = "+4915259532519", Amount = 3000.90m, DueDate = new DateOnly(2026, 10, 5) });
+            new Customer { CreditNumber = "CUS-10001", Name = "Dawood Ahmed", PhoneNumber = "+15005550006", Amount = 10.00m, DueDate = new DateOnly(2026, 12, 10) },
+            new Customer { CreditNumber = "CUS-10002", Name = "John Smith", PhoneNumber = "+15005551000", Amount = 200.10m, DueDate = new DateOnly(2026, 12, 1) },
+            new Customer { CreditNumber = "CUS-10003", Name = "Paul Walker", PhoneNumber = "+15005551999", Amount = 3000.90m, DueDate = new DateOnly(2026, 10, 5) });
 
         await db.SaveChangesAsync();
     }
